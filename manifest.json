@@ -1,0 +1,10 @@
+{
+  "name": "Link Snapshot: Copy & Restore Tabs",
+  "description": "One-click copy all open tab links to text, and re-open them later from text.",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "permissions": ["tabs", "clipboardWrite", "clipboardRead"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

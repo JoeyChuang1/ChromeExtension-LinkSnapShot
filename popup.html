@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Link Snapshot</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Link Snapshot</h1>
+      <label class="toggle">
+        <input type="checkbox" id="currentWindowOnly" />
+        <span>Only this window</span>
+      </label>
+    </header>
+
+    <main>
+      <div class="controls">
+        <button id="copyBtn" class="primary">Copy All Links</button>
+        <button id="openBtn">Open Links</button>
+      </div>
+
+      <textarea
+        id="linksText"
+        placeholder="Links will appear here after copying. Or paste newline-separated links here, then press “Open Links”."
+        rows="10"
+        spellcheck="false"
+      ></textarea>
+
+      <div id="status" aria-live="polite"></div>
+    </main>
+
+    <footer>
+      <small>Format: one URL per line. Non-http(s) lines are ignored.</small>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
